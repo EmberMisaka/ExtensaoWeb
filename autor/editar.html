@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Edição | FakeNews 99</title>
+    <link rel="stylesheet" href="../assets/css/estilo.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <span>FakeNews 99 <small style="color: var(--accent);">| Moderador</small></span>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Painel</a></li>
+                <li><a href="perfil.html">Meu Perfil</a></li>
+                <li><a href="../index.html">Sair</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <header class="page-header">
+            <div>
+                <h1>Gestão de Conteúdo</h1>
+                <p style="color: var(--text-dim);">Aprovação e moderação de notícias do portal.</p>
+            </div>
+            <div class="stats-mini">
+                <span><strong>12</strong> Pendentes</span>
+            </div>
+        </header>
+
+        <section class="table-container">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Notícia</th>
+                        <th>Autor</th>
+                        <th>UF</th>
+                        <th>Status</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <strong>Crise de Chips em 2026</strong><br>
+                            <small style="color: var(--text-dim);">Tag: Tecnologia</small>
+                        </td>
+                        <td>Ana Souza</td>
+                        <td>SP</td>
+                        <td><span class="status-badge published">Publicado</span></td>
+                        <td>
+                            <div class="action-group">
+                                <button class="btn-sm btn-unpublish">Despublicar</button>
+                                <a href="editar-noticia.html" class="btn-sm btn-edit-alt">Editar</a>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <strong>Novo Viaduto em Brasília</strong><br>
+                            <small style="color: var(--text-dim);">Tag: Cidades</small>
+                        </td>
+                        <td>Marcos Lima</td>
+                        <td>DF</td>
+                        <td><span class="status-badge draft">Pendente</span></td>
+                        <td>
+                            <div class="action-group">
+                                <button class="btn-sm btn-publish">Publicar</button>
+                                <a href="editar-noticia.html" class="btn-sm btn-edit-alt">Editar</a>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Perfil | Leitor</title>
+    <link rel="stylesheet" href="../assets/css/estilo.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo"><a href="index.html">FakeNews 99</a></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="../index.html">Sair</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container profile-layout">
+        <aside class="profile-sidebar">
+            <div class="profile-card-mini">
+                <img src="../assets/images/perfis/user2.png" alt="Avatar">
+                <h3>Maria Oliveira</h3>
+                <p>Leitora Ativa</p>
+            </div>
+            <nav class="side-nav">
+                <a href="#dados" class="active">Meus Dados</a>
+                <a href="#comentarios">Meus Comentários</a>
+            </nav>
+        </aside>
+
+        <section class="profile-content">
+            <div id="dados" class="content-section">
+                <h2>Editar Cadastro</h2>
+                <form class="editor-form">
+                    <div class="input-group">
+                        <label>Nome</label>
+                        <input type="text" value="Maria Oliveira">
+                    </div>
+                    <div class="input-group">
+                        <label>E-mail</label>
+                        <input type="email" value="maria.oliveira@email.com">
+                    </div>
+                    <button type="submit" class="btn-primary">Atualizar Dados</button>
+                </form>
+            </div>
+
+            <div id="comentarios" class="content-section" style="margin-top: 40px;">
+                <h2>Meus Comentários Recentes</h2>
+                <div class="history-list">
+                    <div class="history-item">
+                        <p>"Excelente artigo sobre as novas GPUs!"</p>
+                        <small>Em: <em>Impacto da IA no Hardware</em> - 12/04/2026</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar Notícia | FakeNews 99</title>
+    <link rel="stylesheet" href="../assets/css/estilo.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <a href="index.html" style="text-decoration: none; color: inherit;">
+                <span>FakeNews 99 <small style="color: var(--text-dim);">| Autor</small></span>
+            </a>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Minhas Notícias</a></li>
+                <li><a href="perfil.html">Meu Perfil</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="form-container">
+            <header class="page-header">
+                <h1>Criar Nova Notícia</h1>
+                <p style="color: var(--text-dim);">Preencha os campos abaixo para publicar ou salvar um rascunho.</p>
+            </header>
+
+            <form id="formNovaNoticia" class="editor-form">
+                <div class="input-group">
+                    <label for="titulo">Título da Notícia</label>
+                    <input type="text" id="titulo" placeholder="Ex: Avanços tecnológicos em 2026..." required>
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <label for="tag">Categoria (Tag)</label>
+                        <select id="tag" required>
+                            <option value="">Selecione...</option>
+                            <option value="tecnologia">Tecnologia</option>
+                            <option value="carros">Carros</option>
+                            <option value="cidades">Cidades</option>
+                            <option value="finanças">Finanças</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="uf">Localidade (UF)</label>
+                        <select id="uf" required>
+                            <option value="">Selecione...</option>
+                            <option value="DF">Distrito Federal</option>
+                            <option value="SC">Santa Catarina</option>
+                            <option value="SP">São Paulo</option>
+                            <option value="RJ">Rio de Janeiro</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="conteudo">Conteúdo</label>
+                    <textarea id="conteudo" rows="12" placeholder="Escreva sua notícia aqui..." required></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn-secondary" onclick="window.location.href='index.html'">Cancelar</button>
+                    <div class="main-actions">
+                        <button type="button" class="btn-outline">Salvar Rascunho</button>
+                        <button type="submit" class="btn-primary">Publicar Notícia</button>
+                    </div>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <script src="../assets/js/autor.js"></script>
+</body>
+</html>

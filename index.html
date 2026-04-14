@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FakeNews Grupo 99 | Home</title>
+    <link rel="stylesheet" href="assets/css/estilo.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <img src="assets/images/logo.png" alt="Logo">
+            <span>FakeNews 99</span>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="publico/busca_uf.html">Busca por UF</a></li>
+                <li><a href="publico/cadastro.html">Cadastro</a></li>
+                <li><a href="publico/login.html" class="btn-login">Entrar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Últimas Notícias</h1>
+            <p>Informação direta e minimalista.</p>
+        </section>
+
+        <div class="search-bar">
+            <input type="text" id="tagSearch" onkeyup="filtrarNoticias()" placeholder="Digite uma tag (ex: tecnologia, carros)...">
+            <button type="button">Buscar</button>
+        </div>
+
+        <section class="news-grid">
+            <article class="news-card">
+                <div class="news-content">
+                    <span class="tag">Tecnologia</span>
+                    <h2>Título da Notícia de Exemplo</h2>
+                    <p>Uma breve descrição do que aconteceu nesta notícia importante...</p>
+                    <div class="news-footer">
+                        <span class="date">14 Abr 2026</span>
+                        <a href="publico/detalhe.html" class="read-more">Ler mais →</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <div class="news-content">
+                    <span class="tag">Política</span>
+                    <h2>Desenvolvimento Sustentável em BSB</h2>
+                    <p>Novas diretrizes para o crescimento urbano na capital federal.</p>
+                    <div class="news-footer">
+                        <span class="date">13 Abr 2026</span>
+                        <a href="publico/detalhe.html" class="read-more">Ler mais →</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 FakeNews Grupo 99. Desenvolvido para fins acadêmicos.</p>
+            <div class="footer-links">
+                <a href="#">Privacidade</a>
+                <a href="#">Termos de Uso</a>
+                <a href="#">Contato</a>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
